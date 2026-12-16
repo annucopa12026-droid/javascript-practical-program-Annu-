@@ -1,2 +1,2 @@
-# javascript-practical-program-Annu-
+# JavaScript-Practical-Program-Annu-
 javascript program 
